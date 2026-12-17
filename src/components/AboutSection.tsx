@@ -1,4 +1,4 @@
-import { User, Sparkles } from 'lucide-react';
+import { User, Sparkles, FileDown } from 'lucide-react';
 import { portfolioData, privacyConfig } from '../data/portfolio';
 import { RetroWindow } from './RetroWindow';
 import { SectionHeading } from './SectionHeading';
@@ -66,7 +66,7 @@ export function AboutSection() {
 
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Bio Window */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <RetroWindow title="about_me.txt" titleBarVariant="plum" className="h-full">
             <div className="flex items-center gap-2.5 text-plum-900">
               <span className="flex h-9 w-9 items-center justify-center rounded-xl border-2 border-plum-900 bg-peach-200">
@@ -100,7 +100,7 @@ export function AboutSection() {
         </div>
 
         {/* Personal Info Window */}
-        <div className="lg:col-span-5">
+        <div className="min-w-0 lg:col-span-5">
           <RetroWindow
             title="personal_info.sys"
             titleBarVariant="lavender"
@@ -122,12 +122,23 @@ export function AboutSection() {
                   <dt className="shrink-0 font-mono text-xs font-medium text-plum-900/75">
                     {row.label}
                   </dt>
-                  <dd className="break-words text-sm font-medium text-plum-900 sm:text-right">
+                  <dd className="break-all text-sm font-medium text-plum-900 sm:break-words sm:text-right">
                     {row.value}
                   </dd>
                 </div>
               ))}
             </dl>
+
+            <div className="mt-5 border-t-2 border-dashed border-plum-900/20 pt-4">
+              <a
+                href={owner.cvUrl}
+                download={owner.cvFileName}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl border-2 border-plum-900 bg-coral-400 px-4 py-2.5 font-mono text-xs font-medium text-plum-900 os-button-shadow hover:bg-coral-300 sm:text-sm"
+              >
+                <FileDown className="h-4 w-4" />
+                <span>Download Curriculum Vitae (PDF)</span>
+              </a>
+            </div>
           </RetroWindow>
         </div>
       </div>
