@@ -109,6 +109,8 @@ export const portfolioData = {
      */
     profilePhoto: '/images/evelyn-profile.jpg',
     profilePhotoAlt: 'Portrait photo of Evelyn N. Saldivar',
+    cvUrl: '/Evelyn_N_Saldivar_CV.pdf',
+    cvFileName: 'Evelyn_N_Saldivar_CV.pdf',
     personalInfo: {
       age: '21',
       birthDate: 'August 27, 2005',
@@ -352,18 +354,11 @@ export const portfolioData = {
       isPlaceholder: false,
     },
     {
-      id: 'social-linkedin',
-      label: 'LinkedIn',
-      handle: 'Evelyn N. Saldivar (placeholder)',
-      url: 'https://www.linkedin.com/',
-      isPlaceholder: true,
-    },
-    {
       id: 'social-facebook',
       label: 'Facebook',
-      handle: 'Evelyn Saldivar (placeholder)',
-      url: 'https://www.facebook.com/',
-      isPlaceholder: true,
+      handle: '@diaryofeveee',
+      url: 'https://www.facebook.com/diaryofeveee',
+      isPlaceholder: false,
     },
   ] as SocialLink[],
 
