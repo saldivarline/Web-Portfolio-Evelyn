@@ -339,8 +339,7 @@ export const portfolioData = {
 
   /**
    * --------------------------------------------------------------------------
-   * 8. SOCIAL LINKS ([EDITABLE PLACEHOLDERS])
-   * Update the `url` and `handle` values with your real social profile links.
+   * 8. SOCIAL LINKS
    * --------------------------------------------------------------------------
    */
   socialLinks: [
@@ -349,6 +348,13 @@ export const portfolioData = {
       label: 'GitHub',
       handle: '@saldivarline',
       url: 'https://github.com/saldivarline',
+      isPlaceholder: false,
+    },
+    {
+      id: 'social-linkedin',
+      label: 'LinkedIn',
+      handle: 'in/eveline-saldivar-94542b266',
+      url: 'https://www.linkedin.com/in/eveline-saldivar-94542b266',
       isPlaceholder: false,
     },
     {
