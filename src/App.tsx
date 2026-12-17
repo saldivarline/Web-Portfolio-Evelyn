@@ -10,7 +10,7 @@ import { SeminarsSection } from './components/SeminarsSection';
 import { SkillsSection } from './components/SkillsSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
-import { FloatingSparkles } from './components/PixelIcons';
+import { FloatingSparkles, PixelSparkleDivider, SparkleStar } from './components/PixelIcons';
 
 /**
  * Root Application Component.
@@ -64,11 +64,40 @@ export function App() {
 
         <main id="main-content" className="relative z-10">
           <HeroSection />
+
+          {/* Retro Y2K OS Status Ribbon */}
+          <div
+            aria-hidden="true"
+            className="mx-auto max-w-6xl px-4 pb-2 sm:px-6"
+          >
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 rounded-2xl border-2 border-plum-900 bg-peach-200/90 px-4 py-2 font-mono text-xs font-medium text-plum-900 shadow-[3px_3px_0px_#3B1D5A]">
+              <span className="inline-flex items-center gap-1.5">
+                <SparkleStar size={14} fill="#F77870" />
+                <span>BUKIDNON, PH</span>
+              </span>
+              <span className="hidden sm:inline">•</span>
+              <span className="inline-flex items-center gap-1.5">
+                <SparkleStar size={14} fill="#CDB8FF" />
+                <span>WEB &amp; IOT BUILDS</span>
+              </span>
+              <span className="hidden sm:inline">•</span>
+              <span className="inline-flex items-center gap-1.5">
+                <SparkleStar size={14} fill="#FFF9F8" />
+                <span>BSIT PORTFOLIO</span>
+              </span>
+            </div>
+          </div>
+
           <AboutSection />
+          <PixelSparkleDivider />
           <EducationSection />
+          <PixelSparkleDivider />
           <ProjectsSection />
+          <PixelSparkleDivider />
           <SeminarsSection />
+          <PixelSparkleDivider />
           <SkillsSection />
+          <PixelSparkleDivider />
           <ContactSection />
         </main>
 

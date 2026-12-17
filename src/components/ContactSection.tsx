@@ -5,17 +5,12 @@ import {
   MapPin,
   Phone,
   CheckCircle2,
-  AlertCircle,
   Copy,
   Check,
   ExternalLink,
 } from 'lucide-react';
 import { portfolioData, privacyConfig } from '../data/portfolio';
-import {
-  isFirebaseConfigured,
-  submitContactMessage,
-  buildMailtoUrl,
-} from '../lib/firebase';
+import { buildMailtoUrl } from '../lib/contact';
 import { RetroWindow } from './RetroWindow';
 import { SectionHeading } from './SectionHeading';
 import { iconMail, iconMailWebp } from '../assets';
@@ -28,9 +23,8 @@ interface FormErrors {
 
 /**
  * Contact Section:
- * - Left: Validated Contact Form backed by Firebase Firestore (`contact_messages`)
- *   with automatic `mailto:` fallback when `VITE_FIREBASE_*` keys are missing.
- * - Right: Contact details & editable social link placeholders.
+ * - Left: Validated Contact Form that opens a pre-filled `mailto:` inquiry.
+ * - Right: Contact details, copy-to-clipboard buttons, and social links.
  */
 export function ContactSection() {
   const { owner, socialLinks } = portfolioData;
@@ -39,10 +33,7 @@ export function ContactSection() {
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
   const [errors, setErrors] = useState<FormErrors>({});
-  const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'fallback' | 'error'>(
-    'idle'
-  );
-  const [statusNote, setStatusNote] = useState('');
+  const [status, setStatus] = useState<'idle' | 'sent'>('idle');
   const [copiedField, setCopiedField] = useState<string | null>(null);
 
   const validate = (): FormErrors => {
@@ -60,43 +51,19 @@ export function ContactSection() {
     return nextErrors;
   };
 
-  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const validationErrors = validate();
     setErrors(validationErrors);
     if (Object.keys(validationErrors).length > 0) return;
 
-    // Graceful fallback to mailto if Firebase env vars are missing
-    if (!isFirebaseConfigured) {
-      const mailtoHref = buildMailtoUrl(owner.personalEmail, {
-        name,
-        email,
-        message,
-      });
-      setStatus('fallback');
-      setStatusNote(
-        'Opening your email app so you can send your message directly.'
-      );
-      window.location.href = mailtoHref;
-      return;
-    }
-
-    setStatus('submitting');
-    setStatusNote('');
-
-    try {
-      await submitContactMessage({ name, email, message });
-      setStatus('success');
-      setStatusNote('Message sent! Thank you for reaching out — I will reply soon.');
-      setName('');
-      setEmail('');
-      setMessage('');
-    } catch {
-      setStatus('error');
-      setStatusNote(
-        'Could not send via Firestore right now. You can use the direct email button below.'
-      );
-    }
+    const mailtoHref = buildMailtoUrl(owner.personalEmail, {
+      name,
+      email,
+      message,
+    });
+    setStatus('sent');
+    window.location.href = mailtoHref;
   };
 
   const handleCopy = async (label: string, value: string) => {
@@ -216,24 +183,17 @@ export function ContactSection() {
               </div>
 
               {/* Submission Feedback */}
-              {status === 'success' && (
+              {status === 'sent' && (
                 <div
                   role="status"
-                  className="flex items-start gap-2 rounded-xl border-2 border-plum-900 bg-lavender-300 p-3 text-sm font-medium text-plum-900"
-                >
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
-                  <span>{statusNote}</span>
-                </div>
-              )}
-
-              {(status === 'error' || status === 'fallback') && (
-                <div
-                  role="status"
-                  className="flex flex-col gap-2 rounded-xl border-2 border-plum-900 bg-peach-200 p-3 text-sm text-plum-900"
+                  className="flex flex-col gap-2 rounded-xl border-2 border-plum-900 bg-lavender-300 p-3 text-sm text-plum-900"
                 >
                   <div className="flex items-start gap-2 font-medium">
-                    <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
-                    <span>{statusNote}</span>
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" />
+                    <span>
+                      Your email app is opening with your message pre-filled for{' '}
+                      {owner.personalEmail}.
+                    </span>
                   </div>
                   <a
                     href={directMailtoHref}
@@ -248,13 +208,10 @@ export function ContactSection() {
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <button
                   type="submit"
-                  disabled={status === 'submitting'}
-                  className="inline-flex items-center gap-2 rounded-xl border-2 border-plum-900 bg-coral-400 px-5 py-2.5 font-mono text-sm font-medium text-plum-900 os-button-shadow hover:bg-coral-300 disabled:cursor-not-allowed disabled:opacity-60"
+                  className="inline-flex items-center gap-2 rounded-xl border-2 border-plum-900 bg-coral-400 px-5 py-2.5 font-mono text-sm font-medium text-plum-900 os-button-shadow hover:bg-coral-300"
                 >
                   <Send className="h-4 w-4" />
-                  <span>
-                    {status === 'submitting' ? 'Sending...' : 'Send Message'}
-                  </span>
+                  <span>Send Message</span>
                 </button>
 
                 <a

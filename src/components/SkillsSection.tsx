@@ -1,12 +1,14 @@
-import { Wrench, Edit3 } from 'lucide-react';
+import { Wrench } from 'lucide-react';
 import { portfolioData } from '../data/portfolio';
 import { RetroWindow } from './RetroWindow';
 import { SectionHeading } from './SectionHeading';
 import { SparkleStar } from './PixelIcons';
 import { iconCode, iconCodeWebp } from '../assets';
 
+const CHIP_STAR_COLORS = ['#F79B95', '#CDB8FF', '#F77870'];
+
 /**
- * Skills Section: Clearly marked editable starter chips grouped by category.
+ * Skills Section: Technical stack & tools grouped by category.
  */
 export function SkillsSection() {
   const { skillsConfig } = portfolioData;
@@ -21,29 +23,12 @@ export function SkillsSection() {
         <SectionHeading
           eyebrow="C:\Users\Evelyn\Skills"
           title="Skills & Toolkit"
-          subtitle="Technologies and tools I work with — ready to expand as I grow."
+          subtitle="Technologies and tools I use to build web apps and IoT dashboards."
           icon={{ png: iconCode, webp: iconCodeWebp, width: 48, height: 31 }}
         />
       </div>
 
-      <RetroWindow
-        title="skills_stack.cfg"
-        titleBarVariant="lavender"
-        badge={skillsConfig.isEditablePlaceholder ? 'EDITABLE' : undefined}
-      >
-        {/* Clear Editable Placeholder Notice */}
-        {skillsConfig.isEditablePlaceholder && (
-          <div className="mb-6 flex flex-col items-start justify-between gap-2 rounded-xl border-2 border-dashed border-plum-900 bg-peach-100 px-4 py-3 sm:flex-row sm:items-center">
-            <div className="flex items-center gap-2 text-xs font-medium text-plum-900 sm:text-sm">
-              <Edit3 className="h-4 w-4 shrink-0 text-coral-500" />
-              <span>{skillsConfig.helperNote}</span>
-            </div>
-            <span className="shrink-0 rounded-md border border-plum-900 bg-lavender-300 px-2 py-0.5 font-mono text-[11px] font-medium text-plum-900">
-              Placeholder List
-            </span>
-          </div>
-        )}
-
+      <RetroWindow title="skills_stack.cfg" titleBarVariant="lavender" badge="STACK">
         <div className="grid gap-6 md:grid-cols-2">
           {skillsConfig.groups.map((group) => (
             <div
@@ -58,12 +43,15 @@ export function SkillsSection() {
               </div>
 
               <div className="flex flex-wrap gap-2.5">
-                {group.items.map((skill) => (
+                {group.items.map((skill, idx) => (
                   <span
                     key={skill.name}
                     className="inline-flex items-center gap-2 rounded-xl border-2 border-plum-900 bg-surface px-3.5 py-2 font-mono text-xs font-medium text-plum-900 shadow-[2px_2px_0px_#3B1D5A] transition-transform hover:-translate-y-0.5 sm:text-sm"
                   >
-                    <SparkleStar size={14} fill="#F79B95" />
+                    <SparkleStar
+                      size={14}
+                      fill={CHIP_STAR_COLORS[idx % CHIP_STAR_COLORS.length]}
+                    />
                     <span>{skill.name}</span>
                   </span>
                 ))}
