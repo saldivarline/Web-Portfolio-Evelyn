@@ -75,7 +75,7 @@ export function ContactSection() {
       });
       setStatus('fallback');
       setStatusNote(
-        'Firebase keys are not configured yet — opening your email client instead.'
+        'Opening your email app so you can send your message directly.'
       );
       window.location.href = mailtoHref;
       return;
@@ -132,19 +132,13 @@ export function ContactSection() {
 
       <div className="grid gap-6 lg:grid-cols-12">
         {/* Contact Form Window */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <RetroWindow
             title="send_message.exe"
             titleBarVariant="plum"
-            badge={isFirebaseConfigured ? 'FIRESTORE' : 'MAILTO MODE'}
+            badge="INBOX"
           >
             <form onSubmit={handleSubmit} noValidate className="space-y-4">
-              {!isFirebaseConfigured && (
-                <div className="rounded-xl border-2 border-plum-900 bg-lavender-100 px-3.5 py-2.5 font-mono text-xs text-plum-900">
-                  Firebase env vars are optional — submitting opens a pre-filled email to{' '}
-                  <span className="font-semibold">{owner.personalEmail}</span>.
-                </div>
-              )}
 
               <div>
                 <label
@@ -259,11 +253,7 @@ export function ContactSection() {
                 >
                   <Send className="h-4 w-4" />
                   <span>
-                    {status === 'submitting'
-                      ? 'Sending...'
-                      : isFirebaseConfigured
-                        ? 'Send Message'
-                        : 'Send via Email App'}
+                    {status === 'submitting' ? 'Sending...' : 'Send Message'}
                   </span>
                 </button>
 
@@ -279,8 +269,8 @@ export function ContactSection() {
           </RetroWindow>
         </div>
 
-        {/* Contact Details & Social Placeholders */}
-        <div className="lg:col-span-5">
+        {/* Contact Details & Social Links */}
+        <div className="min-w-0 lg:col-span-5">
           <RetroWindow
             title="contact_card.vcf"
             titleBarVariant="coral"
