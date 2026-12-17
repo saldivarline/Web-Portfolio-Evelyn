@@ -24,13 +24,13 @@ export function EducationSection() {
       </div>
 
       <RetroWindow title="education.log" titleBarVariant="coral" badge="3 RECORDS">
-        <ol className="relative space-y-6 border-l-[3px] border-plum-900 pl-6 sm:ml-2 sm:pl-8">
+        <ol className="relative space-y-5 border-l-[3px] border-plum-900 pl-5 sm:ml-2 sm:space-y-6 sm:pl-8">
           {portfolioData.education.map((edu, index) => (
             <li key={edu.id} className="relative">
               {/* Timeline Marker */}
               <span
                 aria-hidden="true"
-                className={`absolute -left-[35px] top-1.5 flex h-6 w-6 items-center justify-center rounded-full border-[2.5px] border-plum-900 sm:-left-[43px] ${
+                className={`absolute -left-[33px] top-1.5 flex h-6 w-6 items-center justify-center rounded-full border-[2.5px] border-plum-900 sm:-left-[45px] ${
                   index === 0 ? 'bg-coral-400' : 'bg-lavender-300'
                 }`}
               >
