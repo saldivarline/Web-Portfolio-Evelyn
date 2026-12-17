@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ArrowDownRight, Mail, MapPin, Terminal } from 'lucide-react';
+import { ArrowDownRight, FileDown, Mail, MapPin, Terminal } from 'lucide-react';
 import { portfolioData } from '../data/portfolio';
 import { RetroWindow } from './RetroWindow';
 import { MiniMusicPlayer } from './MiniMusicPlayer';
@@ -64,7 +64,7 @@ export function HeroSection() {
     >
       <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
         {/* Left Column: Main OS Welcome Window */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <div className="mb-4 flex flex-wrap items-center gap-3">
             <SpeechBubble text={owner.greetingBubble} />
             <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-plum-900 bg-lavender-300 px-3 py-1 font-mono text-xs font-medium text-plum-900">
@@ -77,7 +77,7 @@ export function HeroSection() {
             title="welcome_evelyn.exe"
             badge="ONLINE"
             titleBarVariant="plum"
-            bodyClassName="relative p-6 sm:p-8"
+            bodyClassName="relative p-5 sm:p-8"
           >
             {/* Floating Mascot Sticker near the Hero Headline */}
             <motion.div
@@ -112,7 +112,7 @@ export function HeroSection() {
               <span>{owner.role}</span>
             </div>
 
-            <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-plum-900 sm:text-5xl lg:text-[3.35rem]">
+            <h1 className="font-display text-[2rem] font-bold leading-[1.08] tracking-tight text-plum-900 sm:text-5xl lg:text-[3.35rem]">
               <span className="sr-only">{fullName}</span>
               <span aria-hidden="true" className="inline-block transition-transform hover:skew-x-1">
                 {displayedName}
@@ -144,10 +144,10 @@ export function HeroSection() {
             </p>
 
             {/* Primary Calls to Action */}
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
+            <div className="mt-6 flex flex-wrap items-center gap-3 sm:mt-7 sm:gap-3.5">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-xl border-[2.5px] border-plum-900 bg-coral-400 px-5 py-3 font-mono text-sm font-medium text-plum-900 os-button-shadow hover:bg-coral-300"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-[2.5px] border-plum-900 bg-coral-400 px-4 py-2.5 font-mono text-xs font-medium text-plum-900 os-button-shadow hover:bg-coral-300 sm:px-5 sm:py-3 sm:text-sm"
               >
                 <span>View Projects</span>
                 <ArrowDownRight className="h-4 w-4" />
@@ -155,15 +155,24 @@ export function HeroSection() {
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-xl border-[2.5px] border-plum-900 bg-lavender-300 px-5 py-3 font-mono text-sm font-medium text-plum-900 os-button-shadow hover:bg-peach-200"
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-[2.5px] border-plum-900 bg-lavender-300 px-4 py-2.5 font-mono text-xs font-medium text-plum-900 os-button-shadow hover:bg-peach-200 sm:px-5 sm:py-3 sm:text-sm"
               >
                 <Mail className="h-4 w-4" />
                 <span>Contact Me</span>
               </a>
+
+              <a
+                href={owner.cvUrl}
+                download={owner.cvFileName}
+                className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border-[2.5px] border-plum-900 bg-surface px-4 py-2.5 font-mono text-xs font-medium text-plum-900 os-button-shadow hover:bg-peach-100 sm:px-5 sm:py-3 sm:text-sm"
+              >
+                <FileDown className="h-4 w-4" />
+                <span>Download CV</span>
+              </a>
             </div>
 
             {/* Desktop Shortcut Folders using sliced icons */}
-            <div className="mt-8 grid grid-cols-3 gap-2.5 border-t-2 border-dashed border-plum-900/25 pt-5 sm:gap-4">
+            <div className="mt-7 grid grid-cols-3 gap-1.5 border-t-2 border-dashed border-plum-900/25 pt-5 sm:mt-8 sm:gap-4">
               {[
                 {
                   label: 'Projects',
@@ -224,7 +233,7 @@ export function HeroSection() {
         </div>
 
         {/* Right Column: Profile Photo Window + Mini Music Player */}
-        <div className="relative lg:col-span-5">
+        <div className="relative min-w-0 lg:col-span-5">
           {/* Decorative floating sparkles around portrait window */}
           <motion.div
             aria-hidden="true"
