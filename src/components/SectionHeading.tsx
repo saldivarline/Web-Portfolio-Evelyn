@@ -23,9 +23,12 @@ export function SectionHeading({
 }: SectionHeadingProps) {
   return (
     <div className="mb-6 flex flex-col gap-2">
-      <div className="inline-flex w-fit items-center gap-2 rounded-full border-2 border-plum-900 bg-lavender-300 px-3 py-1 font-mono text-xs font-medium text-plum-900 shadow-[2px_2px_0px_#3B1D5A]">
-        <SparkleStar size={14} fill="#F77870" />
-        <span>{eyebrow}</span>
+      <div className="flex items-center gap-2">
+        <div className="inline-flex w-fit items-center gap-2 rounded-full border-2 border-plum-900 bg-lavender-300 px-3 py-1 font-mono text-xs font-medium text-plum-900 shadow-[2px_2px_0px_#3B1D5A]">
+          <SparkleStar size={14} fill="#F77870" />
+          <span>{eyebrow}</span>
+        </div>
+        <SparkleStar size={16} fill="#FABFBA" className="hidden sm:inline-block" />
       </div>
       <div className="flex items-center gap-3">
         {icon && (
