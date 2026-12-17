@@ -307,33 +307,31 @@ export const portfolioData = {
 
   /**
    * --------------------------------------------------------------------------
-   * 7. SKILLS ([EDITABLE PLACEHOLDER LIST])
-   * Replace, add, or remove skill chips below to match your current stack.
+   * 7. SKILLS
    * --------------------------------------------------------------------------
    */
   skillsConfig: {
-    isEditablePlaceholder: true,
-    helperNote:
-      'Editable starter skill chips — customize this list anytime in src/data/portfolio.ts.',
     groups: [
       {
         category: 'Frontend & Web',
         items: [
-          { name: 'HTML', level: 'Editable' },
-          { name: 'CSS', level: 'Editable' },
-          { name: 'JavaScript', level: 'Editable' },
-          { name: 'React', level: 'Editable' },
-          { name: 'Tailwind CSS', level: 'Editable' },
+          { name: 'HTML', level: 'Core' },
+          { name: 'CSS', level: 'Core' },
+          { name: 'JavaScript', level: 'Core' },
+          { name: 'React', level: 'Core' },
+          { name: 'Tailwind CSS', level: 'Core' },
+          { name: 'Responsive UI', level: 'Core' },
         ],
       },
       {
-        category: 'Backend & Tools',
+        category: 'Backend, IoT & Tools',
         items: [
-          { name: 'Firebase', level: 'Editable' },
-          { name: 'Git & GitHub', level: 'Editable' },
-          { name: 'Responsive UI', level: 'Editable' },
-          { name: 'VS Code', level: 'Editable' },
-          { name: 'UI Prototyping', level: 'Editable' },
+          { name: 'Firebase', level: 'Core' },
+          { name: 'Supabase', level: 'Core' },
+          { name: 'ESP32 / IoT', level: 'Core' },
+          { name: 'Git & GitHub', level: 'Core' },
+          { name: 'VS Code', level: 'Core' },
+          { name: 'UI Prototyping', level: 'Core' },
         ],
       },
     ] as SkillGroup[],
