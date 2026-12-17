@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="gw" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FABFBA" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FADFDB"/>
+  <rect width="640" height="360" fill="url(#gw)"/>
+  <rect x="48" y="44" width="544" height="272" rx="14" fill="#3B1D5A"/>
+  <rect x="42" y="38" width="544" height="272" rx="14" fill="#FFF9F8" stroke="#3B1D5A" stroke-width="3"/>
+  <path d="M42 52C42 44.268 48.268 38 56 38H572C579.732 38 586 44.268 586 52V74H42V52Z" fill="#CDB8FF"/>
+  <line x1="42" y1="74" x2="586" y2="74" stroke="#3B1D5A" stroke-width="3"/>
+  <circle cx="564" cy="56" r="5" fill="#F3635A" stroke="#3B1D5A" stroke-width="1.5"/>
+  <circle cx="546" cy="56" r="5" fill="#FABFBA" stroke="#3B1D5A" stroke-width="1.5"/>
+  <circle cx="528" cy="56" r="5" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="1.5"/>
+  <text x="64" y="61" font-family="monospace" font-size="13" font-weight="700" fill="#3B1D5A">ebelen_weather.app</text>
+  <!-- Sun & cloud -->
+  <circle cx="155" cy="176" r="44" fill="#F77870" stroke="#3B1D5A" stroke-width="3.5"/>
+  <path d="M140 226H226C240 226 250 216 250 202C250 189 240 179 228 178C223 160 206 148 187 148C164 148 146 166 146 188C134 191 126 201 126 212C126 220 132 226 140 226Z" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Forecast card -->
+  <rect x="292" y="108" width="260" height="84" rx="12" fill="#FADFDB" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="314" y="140" font-family="monospace" font-size="13" fill="#3B1D5A">MALITBOG, BUKIDNON</text>
+  <text x="314" y="174" font-family="monospace" font-size="30" font-weight="700" fill="#3B1D5A">28°C • SUNNY</text>
+  <!-- Mini hourly pills -->
+  <rect x="292" y="208" width="80" height="68" rx="10" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="332" y="236" text-anchor="middle" font-family="monospace" font-size="12" fill="#3B1D5A">12 PM</text>
+  <text x="332" y="260" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">29°</text>
+  <rect x="382" y="208" width="80" height="68" rx="10" fill="#FABFBA" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="422" y="236" text-anchor="middle" font-family="monospace" font-size="12" fill="#3B1D5A">3 PM</text>
+  <text x="422" y="260" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">27°</text>
+  <rect x="472" y="208" width="80" height="68" rx="10" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="512" y="236" text-anchor="middle" font-family="monospace" font-size="12" fill="#3B1D5A">6 PM</text>
+  <text x="512" y="260" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">23°</text>
+</svg>

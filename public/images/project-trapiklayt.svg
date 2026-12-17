@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="gt" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FABFBA" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FADFDB"/>
+  <rect width="640" height="360" fill="url(#gt)"/>
+  <rect x="48" y="44" width="544" height="272" rx="14" fill="#3B1D5A"/>
+  <rect x="42" y="38" width="544" height="272" rx="14" fill="#FFF9F8" stroke="#3B1D5A" stroke-width="3"/>
+  <path d="M42 52C42 44.268 48.268 38 56 38H572C579.732 38 586 44.268 586 52V74H42V52Z" fill="#3B1D5A"/>
+  <text x="64" y="61" font-family="monospace" font-size="13" fill="#FADFDB">ebelen_trapiklayt.sim</text>
+  <!-- Traffic light housing -->
+  <rect x="116" y="102" width="104" height="184" rx="20" fill="#3B1D5A"/>
+  <circle cx="168" cy="142" r="22" fill="#F3635A" stroke="#FADFDB" stroke-width="3"/>
+  <circle cx="168" cy="194" r="22" fill="#FFD166" stroke="#FADFDB" stroke-width="3"/>
+  <circle cx="168" cy="246" r="22" fill="#63D471" stroke="#FADFDB" stroke-width="3"/>
+  <!-- State indicators -->
+  <rect x="262" y="108" width="286" height="48" rx="10" fill="#FABFBA" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="282" y="138" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">STOP  • RED SIGNAL</text>
+  <rect x="262" y="170" width="286" height="48" rx="10" fill="#FADFDB" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="282" y="200" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">READY • AMBER SIGNAL</text>
+  <rect x="262" y="232" width="286" height="48" rx="10" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="282" y="262" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">GO    • GREEN SIGNAL</text>
+</svg>
