@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="gl" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FABFBA" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FADFDB"/>
+  <rect width="640" height="360" fill="url(#gl)"/>
+  <rect x="48" y="44" width="544" height="272" rx="14" fill="#3B1D5A"/>
+  <rect x="42" y="38" width="544" height="272" rx="14" fill="#FFF9F8" stroke="#3B1D5A" stroke-width="3"/>
+  <path d="M42 52C42 44.268 48.268 38 56 38H572C579.732 38 586 44.268 586 52V74H42V52Z" fill="#F79B95"/>
+  <line x1="42" y1="74" x2="586" y2="74" stroke="#3B1D5A" stroke-width="3"/>
+  <text x="64" y="61" font-family="monospace" font-size="13" font-weight="700" fill="#3B1D5A">ebelen_LED.ctrl</text>
+  <!-- LED array -->
+  <rect x="78" y="108" width="472" height="106" rx="14" fill="#3B1D5A"/>
+  <circle cx="136" cy="161" r="24" fill="#F3635A" stroke="#FADFDB" stroke-width="3"/>
+  <circle cx="222" cy="161" r="24" fill="#FFD166" stroke="#FADFDB" stroke-width="3"/>
+  <circle cx="308" cy="161" r="24" fill="#63D471" stroke="#FADFDB" stroke-width="3"/>
+  <circle cx="394" cy="161" r="24" fill="#CDB8FF" stroke="#FADFDB" stroke-width="3"/>
+  <circle cx="480" cy="161" r="24" fill="#FABFBA" stroke="#FADFDB" stroke-width="3"/>
+  <!-- Toggle switches -->
+  <rect x="78" y="232" width="144" height="48" rx="10" fill="#F77870" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="150" y="261" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#3B1D5A">POWER: ON</text>
+  <rect x="242" y="232" width="144" height="48" rx="10" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="314" y="261" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#3B1D5A">BLINK MODE</text>
+  <rect x="406" y="232" width="144" height="48" rx="10" fill="#FADFDB" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="478" y="261" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#3B1D5A">PATTERN 04</text>
+</svg>

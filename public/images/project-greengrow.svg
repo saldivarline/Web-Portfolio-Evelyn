@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FABFBA" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FADFDB"/>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <!-- Dashboard card -->
+  <rect x="48" y="44" width="544" height="272" rx="14" fill="#3B1D5A"/>
+  <rect x="42" y="38" width="544" height="272" rx="14" fill="#FFF9F8" stroke="#3B1D5A" stroke-width="3"/>
+  <path d="M42 52C42 44.268 48.268 38 56 38H572C579.732 38 586 44.268 586 52V74H42V52Z" fill="#3B1D5A"/>
+  <circle cx="564" cy="56" r="5" fill="#F3635A"/>
+  <circle cx="546" cy="56" r="5" fill="#FABFBA"/>
+  <circle cx="528" cy="56" r="5" fill="#CDB8FF"/>
+  <text x="64" y="61" font-family="monospace" font-size="13" fill="#FADFDB">greengrow_monitor.exe</text>
+  <!-- Tomato illustration -->
+  <circle cx="152" cy="186" r="58" fill="#F3635A" stroke="#3B1D5A" stroke-width="3.5"/>
+  <ellipse cx="134" cy="166" rx="14" ry="8" transform="rotate(-25 134 166)" fill="#FABFBA"/>
+  <path d="M152 128C144 114 130 112 122 120C134 126 142 132 152 134C162 132 170 126 182 120C174 112 160 114 152 128Z" fill="#63B877" stroke="#3B1D5A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Telemetry cards -->
+  <rect x="248" y="102" width="144" height="72" rx="10" fill="#FADFDB" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="264" y="128" font-family="monospace" font-size="12" fill="#3B1D5A">SOIL MOISTURE</text>
+  <text x="264" y="156" font-family="monospace" font-size="24" font-weight="700" fill="#3B1D5A">68%</text>
+  <rect x="410" y="102" width="144" height="72" rx="10" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <text x="426" y="128" font-family="monospace" font-size="12" fill="#3B1D5A">TEMPERATURE</text>
+  <text x="426" y="156" font-family="monospace" font-size="24" font-weight="700" fill="#3B1D5A">26.4°C</text>
+  <!-- Graph box -->
+  <rect x="248" y="192" width="306" height="90" rx="10" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <polyline points="266,258 310,240 354,248 398,220 442,228 486,208 534,216" fill="none" stroke="#F3635A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="398" cy="220" r="5" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2"/>
+  <circle cx="486" cy="208" r="5" fill="#F77870" stroke="#3B1D5A" stroke-width="2"/>
+</svg>

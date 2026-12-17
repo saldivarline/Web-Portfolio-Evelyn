@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <pattern id="g2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FABFBA" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#FADFDB"/>
+  <rect width="640" height="360" fill="url(#g2)"/>
+  <rect x="48" y="44" width="544" height="272" rx="14" fill="#3B1D5A"/>
+  <rect x="42" y="38" width="544" height="272" rx="14" fill="#FFF9F8" stroke="#3B1D5A" stroke-width="3"/>
+  <path d="M42 52C42 44.268 48.268 38 56 38H572C579.732 38 586 44.268 586 52V74H42V52Z" fill="#3B1D5A"/>
+  <circle cx="564" cy="56" r="5" fill="#F3635A"/>
+  <circle cx="546" cy="56" r="5" fill="#FABFBA"/>
+  <circle cx="528" cy="56" r="5" fill="#CDB8FF"/>
+  <text x="64" y="61" font-family="monospace" font-size="13" fill="#FADFDB">earlylearn_hub.app</text>
+  <!-- Cute learning blocks -->
+  <rect x="74" y="108" width="84" height="84" rx="14" fill="#FABFBA" stroke="#3B1D5A" stroke-width="3"/>
+  <text x="116" y="162" text-anchor="middle" font-family="monospace" font-size="36" font-weight="700" fill="#3B1D5A">A</text>
+  <rect x="174" y="108" width="84" height="84" rx="14" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="3"/>
+  <text x="216" y="162" text-anchor="middle" font-family="monospace" font-size="36" font-weight="700" fill="#3B1D5A">B</text>
+  <rect x="74" y="206" width="184" height="68" rx="14" fill="#F79B95" stroke="#3B1D5A" stroke-width="3"/>
+  <text x="166" y="246" text-anchor="middle" font-family="monospace" font-size="16" font-weight="700" fill="#3B1D5A">EARLY CHILDHOOD LMS</text>
+  <!-- Lesson cards -->
+  <rect x="284" y="108" width="270" height="48" rx="10" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <circle cx="312" cy="132" r="10" fill="#F77870" stroke="#3B1D5A" stroke-width="2"/>
+  <rect x="334" y="124" width="140" height="14" rx="4" fill="#FADFDB"/>
+  <rect x="284" y="168" width="270" height="48" rx="10" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <circle cx="312" cy="192" r="10" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2"/>
+  <rect x="334" y="184" width="170" height="14" rx="4" fill="#FADFDB"/>
+  <rect x="284" y="228" width="270" height="46" rx="10" fill="#3B1D5A"/>
+  <text x="419" y="256" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#FADFDB">MANOLO FORTICH • COMING SOON</text>
+</svg>

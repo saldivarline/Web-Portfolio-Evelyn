@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FABFBA" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="#FADFDB"/>
+  <rect width="400" height="400" fill="url(#grid)"/>
+  <!-- Sparkles -->
+  <path d="M56 58L61 70L73 75L61 80L56 92L51 80L39 75L51 70L56 58Z" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2.5"/>
+  <path d="M342 74L346 83L355 87L346 91L342 100L338 91L329 87L338 83L342 74Z" fill="#F77870" stroke="#3B1D5A" stroke-width="2.5"/>
+  <circle cx="330" cy="315" r="7" fill="#FABFBA" stroke="#3B1D5A" stroke-width="2.5"/>
+  <!-- Cute retro avatar frame -->
+  <rect x="115" y="92" width="170" height="175" rx="22" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="4"/>
+  <!-- Hair back -->
+  <path d="M142 162C142 120 168 104 200 104C232 104 258 120 258 162V232H142V162Z" fill="#3B1D5A"/>
+  <!-- Shoulders / sweater -->
+  <path d="M135 267C138 232 162 218 200 218C238 218 262 232 265 267H135Z" fill="#F77870" stroke="#3B1D5A" stroke-width="3.5"/>
+  <path d="M178 220L200 242L222 220" fill="#FADFDB" stroke="#3B1D5A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Neck & Face -->
+  <rect x="186" y="198" width="28" height="26" rx="10" fill="#FDE2D4" stroke="#3B1D5A" stroke-width="3"/>
+  <circle cx="200" cy="168" r="40" fill="#FDE2D4" stroke="#3B1D5A" stroke-width="3.5"/>
+  <!-- Bangs -->
+  <path d="M160 162C162 135 178 124 200 124C222 124 238 135 240 162C228 148 212 146 200 152C188 146 172 148 160 162Z" fill="#3B1D5A"/>
+  <!-- Glasses / eyes -->
+  <circle cx="184" cy="168" r="4.5" fill="#3B1D5A"/>
+  <circle cx="216" cy="168" r="4.5" fill="#3B1D5A"/>
+  <circle cx="185.5" cy="166.5" r="1.5" fill="#FFFFFF"/>
+  <circle cx="217.5" cy="166.5" r="1.5" fill="#FFFFFF"/>
+  <!-- Blush & smile -->
+  <ellipse cx="174" cy="178" rx="6" ry="3.5" fill="#F79B95" opacity="0.8"/>
+  <ellipse cx="226" cy="178" rx="6" ry="3.5" fill="#F79B95" opacity="0.8"/>
+  <path d="M191 182C195 188 205 188 209 182" stroke="#3B1D5A" stroke-width="3" stroke-linecap="round"/>
+  <!-- Hair clip -->
+  <rect x="224" y="138" width="16" height="7" rx="3.5" transform="rotate(20 224 138)" fill="#CDB8FF" stroke="#3B1D5A" stroke-width="2"/>
+  <!-- Caption bar -->
+  <rect x="64" y="294" width="272" height="62" rx="12" fill="#3B1D5A"/>
+  <rect x="60" y="290" width="272" height="62" rx="12" fill="#FFFFFF" stroke="#3B1D5A" stroke-width="3"/>
+  <text x="196" y="317" text-anchor="middle" font-family="monospace" font-size="14" font-weight="700" fill="#3B1D5A">PHOTO PLACEHOLDER</text>
+  <text x="196" y="338" text-anchor="middle" font-family="monospace" font-size="12" fill="#F3635A">Replace in src/data/portfolio.ts</text>
+</svg>

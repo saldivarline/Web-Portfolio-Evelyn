@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Theme Tokens & Color Palette (Coral/Peach + Retro Y2K OS Deep Plum/Lavender)
+   ========================================================================== */
+:root {
+  --color-peach-100: #FADFDB;
+  --color-peach-200: #FABFBA;
+  --color-coral-300: #F79B95;
+  --color-coral-400: #F77870;
+  --color-coral-500: #F3635A;
+  --color-plum-900: #3B1D5A;
+  --color-plum-950: #27103F;
+  --color-lavender-300: #CDB8FF;
+  --color-lavender-100: #EFE8FF;
+  --color-surface: #FFF9F8;
+
+  --shadow-os-sm: 3px 3px 0px #3B1D5A;
+  --shadow-os: 5px 5px 0px #3B1D5A;
+  --shadow-os-lg: 7px 7px 0px #3B1D5A;
+
+  --font-display: "Pixelify Sans", system-ui, sans-serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --font-pixel: "VT323", ui-monospace, monospace;
+}
+
+@theme {
+  --color-peach-100: #FADFDB;
+  --color-peach-200: #FABFBA;
+  --color-coral-300: #F79B95;
+  --color-coral-400: #F77870;
+  --color-coral-500: #F3635A;
+  --color-plum-900: #3B1D5A;
+  --color-plum-950: #27103F;
+  --color-lavender-300: #CDB8FF;
+  --color-lavender-100: #EFE8FF;
+  --color-surface: #FFF9F8;
+
+  --font-display: "Pixelify Sans", system-ui, sans-serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --font-pixel: "VT323", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-plum-900);
+    background-color: var(--color-peach-100);
+  }
+
+  /* Ensure anchored sections clear the sticky OS taskbar */
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Accessible keyboard focus indicator */
+  :focus-visible {
+    outline: 3px solid var(--color-plum-900);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 5px var(--color-lavender-300);
+  }
+}
+
+/* ==========================================================================
+   Retro Y2K OS Desktop Surfaces & Utilities
+   ========================================================================== */
+.os-desktop-grid {
+  background-color: var(--color-peach-100);
+  background-image:
+    linear-gradient(to right, rgba(247, 155, 149, 0.24) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(247, 155, 149, 0.24) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.os-window-shadow {
+  box-shadow: var(--shadow-os);
+}
+
+.os-window-shadow-lg {
+  box-shadow: var(--shadow-os-lg);
+}
+
+.os-button-shadow {
+  box-shadow: var(--shadow-os-sm);
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.os-button-shadow:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 4.5px 4.5px 0px #3B1D5A;
+}
+
+.os-button-shadow:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #3B1D5A;
+}
+
+/* Subtle CRT / Y2K scanline overlay option for header bars */
+.os-titlebar-pattern {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(205, 184, 255, 0.08) 0px,
+    rgba(205, 184, 255, 0.08) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Custom retro scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FADFDB;
+  border-left: 2px solid #3B1D5A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F79B95;
+  border: 2px solid #3B1D5A;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F77870;
+}
+
+/* Custom pixel hover cursor on pointer-capable desktop devices only */
+@media (hover: hover) and (pointer: fine) {
+  a:hover,
+  button:not(:disabled):hover,
+  [role="button"]:hover,
+  summary:hover,
+  input[type="submit"]:hover {
+    cursor: url('/assets/brand/cursor-32.png') 3 2, pointer;
+  }
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
